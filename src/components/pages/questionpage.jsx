@@ -59,7 +59,6 @@ export default function QuestionPage() {
       try {
         const userId = user?.id || user?.email || "unknown";
 
-        // ✅ Save answers to backend
         const response = await fetch(
           "http://localhost:5000/api/save-questions",
           {
@@ -75,7 +74,6 @@ export default function QuestionPage() {
         localStorage.setItem("userAnswers", JSON.stringify(answers));
         updateUser({ hasCompletedQuestions: true });
 
-        // ✅ Get the main area to determine homepage
         const areaMain = answers["area"]?.main || answers["2"]?.main || "";
         let htmlFile = "";
         switch (areaMain.toLowerCase()) {
@@ -95,16 +93,9 @@ export default function QuestionPage() {
             htmlFile = "default-home.html";
         }
 
-        // ✅ Fetch ngoName from current answers (like ngoAnswers.json)
         let ngoName = answers["ngoName"] || answers["1"] || null;
 
-        console.log(
-          "🧩 [Redirect Debug] Extracted ngoName from answers:",
-          ngoName
-        );
-
         if (!ngoName) {
-          // fallback to stored user data if not found
           ngoName =
             user?.ngoName ||
             (() => {
@@ -117,22 +108,13 @@ export default function QuestionPage() {
             "default";
         }
 
-        // ✅ Clean ngoName
         ngoName = ngoName
           ? ngoName.toString().trim().replace(/\s+/g, "_").toLowerCase()
           : "default";
 
-        console.log("🎯 [Redirect Debug] Final ngoName:", ngoName);
-
-        // ✅ Build redirect target
-        // ✅ Correct final redirect
         const targetUrl = `/${htmlFile}?ngo=${ngoName}`;
-        console.log("🚀 [Redirect Debug] Redirecting to:", targetUrl);
-        // ✅ Save correct homepage path for logout redirection
         updateUser({ homePage: `${htmlFile}?ngo=${ngoName}` });
-
-        // ✅ Redirect now
-        window.location.href = `/${htmlFile}?ngo=${ngoName}`;
+        window.location.href = targetUrl;
       } catch (err) {
         console.error(err);
         alert("Failed to save your answers. Please try again.");
@@ -142,12 +124,29 @@ export default function QuestionPage() {
 
   return (
     <div className="min-h-screen grid grid-cols-1 md:grid-cols-2">
+      {/* 🟠 Left (White) Section */}
       <div className="flex flex-col justify-start px-6 md:px-16 py-10 bg-white relative">
         <form
           onSubmit={next}
-          className="max-w-md mx-auto w-full space-y-6 mt-16"
+          className="max-w-md mx-auto w-full space-y-6 mt-8"
         >
-          <h1 className="text-2xl md:text-3xl font-semibold text-gray-900">
+          {/* 🟠 Back Button - top left above question */}
+          {index > 0 && (
+            <div className="absolute top-6 left-6 ml-12">
+              <button
+                type="button"
+                onClick={() =>
+                  navigate(`/questions/${index}`, { state: { role } })
+                }
+                className="flex items-center gap-2 px-6 py-2 border-2 border-orange-500 text-orange-500 font-medium rounded-full hover:bg-orange-50 transition"
+              >
+                <span className="text-lg"></span>
+                Back
+              </button>
+            </div>
+          )}
+
+          <h1 className="text-2xl md:text-3xl font-semibold text-gray-900 mt-12">
             {q.text}
           </h1>
 
@@ -251,10 +250,11 @@ export default function QuestionPage() {
         </form>
       </div>
 
+      {/* 🟧 Right (Orange) Section with Logo */}
       <div className="hidden md:flex flex-col bg-orange-500">
         <div className="flex flex-col justify-center items-center h-[70%] w-full px-6 text-center">
           <img
-            src="/ngo-india-logo.png"
+            src="/ngo%20india%20logo.png"
             alt="NGO India Logo"
             className="max-h-[70%] max-w-[60%] object-contain mx-auto"
           />

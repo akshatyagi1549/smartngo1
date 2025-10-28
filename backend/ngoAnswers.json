@@ -3885,5 +3885,137 @@
     "projectMonitoringFeatures": [
       "Knowledge Hub"
     ]
+  },
+  "1761629340718": {
+    "ngoName": "bharatngo",
+    "area": {
+      "main": "Education",
+      "other": ""
+    },
+    "modules": [
+      "Reports & Analytics"
+    ]
+  },
+  "1761630618871": {
+    "ngoName": "bharatngo",
+    "area": {
+      "main": "Education",
+      "other": ""
+    },
+    "scale": [
+      "Local"
+    ],
+    "size": [
+      "Small < ₹50 L"
+    ],
+    "modules": [
+      "Donor Management"
+    ],
+    "donorManagementFeatures": [
+      "Add Donor"
+    ],
+    "financialTrackingFeatures": [
+      "Expense Categories"
+    ]
+  },
+  "1761630845826": {
+    "ngoName": "bharatngo",
+    "area": {
+      "main": "Education",
+      "other": ""
+    },
+    "scale": [
+      "Local"
+    ],
+    "size": [
+      "Small < ₹50 L"
+    ],
+    "modules": [
+      "Donor Management"
+    ],
+    "donorManagementFeatures": [
+      "Donation Trends"
+    ],
+    "financialTrackingFeatures": [
+      "Expense Categories"
+    ]
+  },
+  "1761632868795": {
+    "ngoName": "bharatngo",
+    "area": {
+      "main": "Health",
+      "other": ""
+    },
+    "scale": [
+      "Local"
+    ],
+    "size": [
+      "Small < ₹50 L"
+    ],
+    "modules": [
+      "Donor Management",
+      "Financial Tracking",
+      "NGO Collaboration Hub",
+      "Reports & Analytics"
+    ],
+    "donorManagementFeatures": [
+      "Add Donor",
+      "Recent Donations"
+    ],
+    "financialTrackingFeatures": [
+      "Add Expense",
+      "Financial Health"
+    ],
+    "projectMonitoringFeatures": [
+      "Impact Metrics",
+      "Knowledge Hub"
+    ]
+  },
+  "1761633902414": {
+    "ngoName": "akshaya",
+    "area": {
+      "main": "Health",
+      "other": ""
+    },
+    "scale": [
+      "National"
+    ],
+    "size": [
+      "Medium ₹50 L–₹5 Cr"
+    ],
+    "modules": [
+      "Reports & Analytics",
+      "NGO Collaboration Hub"
+    ]
+  },
+  "1761634090275": {
+    "ngoName": "akshaya",
+    "area": {
+      "main": "Health",
+      "other": ""
+    },
+    "scale": [
+      "National"
+    ],
+    "size": [
+      "Medium ₹50 L–₹5 Cr"
+    ],
+    "modules": [
+      "Donor Management",
+      "Financial Tracking",
+      "Project Monitoring"
+    ],
+    "donorManagementFeatures": [
+      "Add Donor",
+      "Recent Donations"
+    ],
+    "financialTrackingFeatures": [
+      "Add Expense",
+      "Financial Health"
+    ],
+    "projectMonitoringFeatures": [
+      "Impact Metrics",
+      "Project Health"
+    ]
   }
 }

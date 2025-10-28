@@ -747,5 +747,47 @@
     "email": "bhagyacs04@gmail.com",
     "password": "$2b$10$d5ZqyjTiK8yr6Aaf1B2lAOZMQHKLbg4MLMgciFn5cIPXi1FabCteG",
     "role": "employee"
+  },
+  "axar@gmail.com": {
+    "ngoName": "axar",
+    "organization": "bharatngo",
+    "email": "axar@gmail.com",
+    "password": "$2b$10$wuPizEaJHCGtg0YxF6I1YO7vWaiqxvzzDC6Y4i0j0YN1vXgHWdAYW",
+    "role": "executive"
+  },
+  "rahul@gmail.com": {
+    "ngoName": "rahul",
+    "organization": "bharatngo",
+    "email": "rahul@gmail.com",
+    "password": "$2b$10$DUKiQ5Hmj0msutk5NBSiLeKrDBGoCO5rT/fI7cEQC31zGabzHZjya",
+    "role": "executive"
+  },
+  "bhuvi@gmail.com": {
+    "ngoName": "bhuvi",
+    "organization": "bharatngo",
+    "email": "bhuvi@gmail.com",
+    "password": "$2b$10$NDCm6toS.9aghDGCIt1cv.6Hcqg7.3BWvzuruGPQ9qCSkgnT5CqjO",
+    "role": "executive"
+  },
+  "shami@gmail.com": {
+    "ngoName": "shami",
+    "organization": "bharatngo",
+    "email": "shami@gmail.com",
+    "password": "$2b$10$9yBVxsLkGDqKAmC4l4Mc5ujLg6suva2rTIvKltM1XgCpxo5FgJ9Z2",
+    "role": "executive"
+  },
+  "raju123@gmail.com": {
+    "ngoName": "raju",
+    "organization": "akshaya",
+    "email": "raju123@gmail.com",
+    "password": "$2b$10$NhWxkb1rnRDZAWFD/pcyqu4hwhM420hR50ek2Rs.CnK5o.9n3NMUC",
+    "role": "director"
+  },
+  "rama@gmail.com": {
+    "ngoName": "ram",
+    "organization": "akshaya",
+    "email": "rama@gmail.com",
+    "password": "$2b$10$c86cdI5TKBTT.KGONXk/jOHZs7LGeut.7SpHBfJw90eDDx0deGAOe",
+    "role": "executive"
   }
 }
